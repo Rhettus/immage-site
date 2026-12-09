@@ -20,7 +20,7 @@ export const features: Feature[] = [
     points: [
       "No process version to pick: AgX tone mapping plays that part.",
       "Adjust mode: pick a slider with a letter, then change it with the wheel or arrow keys.",
-      "Advanced settings wait behind each panel's sliders icon.",
+      "HSL's Custom tab adjusts any colors you pick from the photo.",
     ],
     compare: {
       before: "media/basic-before.webp",
@@ -80,7 +80,7 @@ export const features: Feature[] = [
     id: "negative",
     guide: "negative",
     title: "Film negatives",
-    lede: "Turn a camera scan of a negative into a positive with darktable's negadoctor, in numbered steps, and convert a whole roll from one frame.",
+    lede: "Turn a camera scan of a negative into a positive with darktable's negadoctor, in guided steps that crop, level and set color and tone. Calibrate roll converts a whole roll consistently in one go.",
     points: [],
   },
   {
@@ -105,6 +105,20 @@ export const features: Feature[] = [
       width: 1600,
       height: 1059,
     },
+  },
+  {
+    id: "auto-cull",
+    guide: "library#auto-cull",
+    title: "Auto Cull",
+    lede: "One click finds blurry photos and groups look-alikes into sets, suggesting which to keep. Review set by set, compare frames side by side, then apply. Nothing is moved or deleted.",
+    points: [],
+  },
+  {
+    id: "tethering",
+    guide: "tethering",
+    title: "Tethered shooting (Experimental)",
+    lede: "Shoot from Immage with live view, camera settings and focus control; new photos appear as you take them. Save a shoot's folder, naming and crop guide as a session, or scan film with the negative steps applied to each frame.",
+    points: [],
   },
   {
     id: "videos",
@@ -173,7 +187,7 @@ export const features: Feature[] = [
     id: "advanced",
     guide: "advanced-mode",
     title: "Module order, presets and color calibration",
-    lede: "Advanced mode adds darktable modules, presets and module order, and profiles a ColorChecker or SpyderCheckr.",
+    lede: "Advanced mode adds darktable modules, presets, saved card layouts and module order, and profiles a ColorChecker or SpyderCheckr.",
     points: [],
   },
   {
@@ -194,7 +208,7 @@ export const features: Feature[] = [
     id: "export",
     guide: "export",
     title: "Export with frames and captions",
-    lede: "To a folder or an Immich album, with sizes, file-name templates, frames, captions and a watermark.",
+    lede: "To a folder, beside the originals or to an Immich album, with sizes, file-name templates, frames, captions and a watermark.",
     points: [],
   },
   {
