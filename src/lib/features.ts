@@ -40,7 +40,7 @@ export const features: Feature[] = [
       src: "media/color-grading.webp",
       alt: "The Color Grading wheels for Midtones, Shadows and Highlights, with the shadows pushed toward teal and the highlights toward orange",
       width: 1600,
-      height: 1059,
+      height: 1046,
     },
   },
   {
@@ -55,9 +55,9 @@ export const features: Feature[] = [
     ],
     media: {
       src: "media/masks.webp",
-      alt: "A linear gradient mask from the top of the photo, shown with its overlay, and the Masks panel with the mask's own Exposure at -0.68",
+      alt: "A linear gradient mask from the top of the photo, shown with its overlay, and the Masks panel with the mask's own Exposure at -0.70",
       width: 1600,
-      height: 1059,
+      height: 1046,
     },
   },
   {
@@ -73,7 +73,7 @@ export const features: Feature[] = [
       src: "media/heal.webp",
       alt: "The Heal panel with one spot on the grille of a red vintage Ford, a dashed circle marking its source, and the Show spots choice",
       width: 1600,
-      height: 1059,
+      height: 1046,
     },
   },
   {
@@ -101,17 +101,26 @@ export const features: Feature[] = [
     ],
     media: {
       src: "media/find.webp",
-      alt: "Find in the column beside the grid, with 3 stars and up and RAW as filter chips, leaving four photos of the red vintage Ford",
+      alt: "Find in the column beside the grid, with the 3+ stars and RAW filters on, leaving four photos of the red vintage Ford",
       width: 1600,
-      height: 1059,
+      height: 1046,
     },
   },
   {
     id: "auto-cull",
     guide: "library#auto-cull",
     title: "Auto Cull",
-    lede: "One click finds blurry photos and groups look-alikes into sets, suggesting which to keep. Review set by set, compare frames side by side, then apply. Nothing is moved or deleted.",
-    points: [],
+    lede: "One click finds blurry photos and groups look-alikes into sets, suggesting which to keep. Nothing is moved or deleted.",
+    points: [
+      "Review set by set and compare frames side by side.",
+      "Change any decision, undo it, then apply.",
+    ],
+    media: {
+      src: "media/auto-cull.webp",
+      alt: "Auto Cull's review of a burst of a small yellow bird on a branch: one set, the best frame marked, the eleven duplicates marked to reject, and the Culling review card's counts",
+      width: 1600,
+      height: 1046,
+    },
   },
   {
     id: "tethering",
@@ -137,7 +146,7 @@ export const features: Feature[] = [
       src: "media/presets.webp",
       alt: "The Presets panel with its groups, and live previews of the photo for the Color Slide film looks",
       width: 1600,
-      height: 1059,
+      height: 1046,
     },
   },
   {
@@ -150,7 +159,7 @@ export const features: Feature[] = [
       src: "media/zones.webp",
       alt: "A black and white version of the Ford with the Zone System panel: a histogram of zones 0 to X and the placement curve",
       width: 1600,
-      height: 1059,
+      height: 1046,
     },
   },
   {
@@ -166,7 +175,7 @@ export const features: Feature[] = [
       src: "media/film-simulation.webp",
       alt: "The Film Simulation panel's first step, with Kodak Gold 200 picked from tiles that preview the photo",
       width: 1600,
-      height: 1059,
+      height: 1046,
     },
   },
   {
@@ -224,7 +233,7 @@ export const features: Feature[] = [
       src: "media/print.webp",
       alt: "The Print panel set to Save as PDF, with the photo placed on a Letter page in the viewer",
       width: 1600,
-      height: 1059,
+      height: 1046,
     },
   },
 ];
