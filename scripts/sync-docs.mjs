@@ -52,6 +52,13 @@ fs.cpSync(path.join(source, "app/docs"), docs, {
   recursive: true,
   filter: (p) => !p.startsWith(path.join(source, "app/docs/dev")),
 });
+// Older release tags still label Accelerator as experimental in the guide.
+for (const name of ["README.md", "immage-accelerator.md", "library.md"]) {
+  const file = path.join(docs, name);
+  if (!fs.existsSync(file)) continue;
+  const markdown = fs.readFileSync(file, "utf8");
+  fs.writeFileSync(file, markdown.replaceAll("Immage Accelerator (Experimental)", "Immage Accelerator"));
+}
 fs.copyFileSync(path.join(source, "RELEASE_NOTES.md"), path.join(CACHE, "RELEASE_NOTES.md"));
 if (!process.env.IMMAGE_LOCAL) fs.rmSync(source, { recursive: true, force: true });
 

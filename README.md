@@ -10,7 +10,7 @@ release.
 
 ## How it builds
 
-`npm run build` runs three steps:
+`npm run build` runs four steps:
 
 1. `scripts/sync-docs.mjs` clones immage's `app/docs` (without `dev/`) and
    `RELEASE_NOTES.md` at the latest release tag into `.cache/immage/`, copies
@@ -21,7 +21,9 @@ release.
    - links between guide pages go to `/guide/<page>/`
    - links to screenshots that don't exist yet are dropped
    - links elsewhere in the repo go to GitHub
-3. `scripts/check-links.mjs` fails the build on any broken internal link or
+3. Pagefind indexes the guide and release notes in `dist/`. Search is available
+   from the site header or with Ctrl+K / Command+K.
+4. `scripts/check-links.mjs` fails the build on any broken internal link or
    anchor.
 
 The guide's sidebar follows the **Contents** list in immage's
@@ -36,6 +38,9 @@ IMMAGE_REF=v0.45.0 npm run sync            # or a branch or tag
 IMMAGE_LOCAL=../immage npm run sync        # or a local checkout
 npm run dev
 ```
+
+Search runs against the built site. Use `npm run build` followed by
+`npm run preview` to try it locally.
 
 Set `GITHUB_TOKEN` (e.g. `GITHUB_TOKEN=$(gh auth token)`) if the GitHub API
 rate limit gets in the way.

@@ -47,7 +47,7 @@ const toc = headings.filter((h) => h.depth === 2 || h.depth === 3);
       </details>
     </aside>
 
-    <article class="prose">
+    <article class="prose" data-pagefind-body>
       <slot />
       <nav class="pager" aria-label="Pages">
         {prev && (
@@ -61,7 +61,7 @@ const toc = headings.filter((h) => h.depth === 2 || h.depth === 3);
           </a>
         )}
       </nav>
-      <p class="edit">
+      <p class="edit" data-pagefind-ignore>
         This page is part of immage's own docs, at {meta.ref}. <a href={source}>View the source on GitHub</a>.
       </p>
     </article>

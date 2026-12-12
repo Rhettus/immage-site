@@ -43,6 +43,23 @@
   }
 }
 
+pagefind-modal,
+pagefind-modal-trigger {
+  --pf-font: var(--font);
+  --pf-background: var(--bg-raised);
+  --pf-text: var(--text);
+  --pf-text-secondary: var(--text-muted);
+  --pf-text-muted: var(--text-muted);
+  --pf-mark: var(--link);
+  --pf-border: var(--line);
+  --pf-border-focus: var(--line-strong);
+  --pf-hover: var(--bg-sunken);
+  --pf-outline-focus: var(--link);
+  --pf-skeleton: var(--bg-sunken);
+  --pf-skeleton-shine: var(--line);
+  --pf-shadow-lg: var(--shadow);
+}
+
 *,
 *::before,
 *::after {
