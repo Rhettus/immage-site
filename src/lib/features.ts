@@ -202,7 +202,7 @@ export const features: Feature[] = [
   {
     id: "accelerator",
     guide: "immage-accelerator",
-    title: "Immage Accelerator (Experimental)",
+    title: "Immage Accelerator",
     lede: "Browse network shares from a shared index and cached previews, with thumbnails synced for offline use. Set it up on the NAS with one command.",
     points: [],
   },
