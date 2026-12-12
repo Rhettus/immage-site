@@ -6,7 +6,9 @@ The website for [Immage](https://github.com/Rhettus/immage), published at
 It is a static [Astro](https://astro.build/) site. The landing page is written
 here; the user guide and release notes are **not**. They come from the immage
 repository at build time, so the guide on the site always matches the latest
-release.
+release. If the guide gets an update between releases, `RELEASE_GUIDE_REFS` in
+`scripts/meta.mjs` points that release to a docs-only branch based on its tag.
+The next release uses its own tag.
 
 ## How it builds
 

@@ -3,10 +3,11 @@ import fs from "node:fs";
 import path from "node:path";
 
 export const REPO = "Rhettus/immage";
-// The guide and release notes are built from this immage branch or tag
-// instead of the latest release, while the downloads still point at the
-// latest release. Set it to "" once the release it names is the latest.
-export const DOCS_REF = "";
+// Optional guide-only updates based on the corresponding published release.
+// A newer release automatically uses its own tag unless listed here.
+export const RELEASE_GUIDE_REFS = {
+  "v0.50.1": "docs/v0.50.1",
+};
 export const CACHE = ".cache/immage";
 // the site is served from the root of https://immage.photo
 export const BASE = "";
