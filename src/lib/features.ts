@@ -125,7 +125,7 @@ export const features: Feature[] = [
     ],
     media: {
       src: "media/auto-cull.webp",
-      alt: "Auto Cull's review of a burst of a small yellow bird on a branch: one set, the best frame marked, the eleven duplicates marked to reject, and the Culling review card's counts",
+      alt: "Auto Cull's results for a burst of a small yellow bird on a branch: the bar over the grid reads 1 set, 10 to reject, with Start review and Apply, one frame marked Best and the others marked Reject",
       width: 1600,
       height: 1046,
     },
