@@ -77,6 +77,13 @@ export const features: Feature[] = [
     },
   },
   {
+    id: "crop",
+    guide: "crop",
+    title: "Crop & Geometry",
+    lede: "Crop, straighten, rotate and correct perspective in one tool, with the pixel size and angle shown as you work. A RAW shot at an in-camera aspect ratio opens with the crop of its JPEG.",
+    points: [],
+  },
+  {
     id: "negative",
     guide: "negative",
     title: "Film negatives",
@@ -110,10 +117,11 @@ export const features: Feature[] = [
     id: "auto-cull",
     guide: "library#auto-cull",
     title: "Auto Cull",
-    lede: "One click finds blurry photos and groups look-alikes into sets, suggesting which to keep. Nothing is moved or deleted.",
+    lede: "Pick General, Portrait, Wildlife or Landscape, or a Quick cull. Auto Cull finds blurry photos and groups look-alikes into sets, suggesting which to keep. Nothing is moved or deleted.",
     points: [
-      "Review set by set and compare frames side by side.",
-      "Change any decision, undo it, then apply.",
+      "Subject focus checks sharpness on faces or the main subject; Portrait also rejects closed eyes.",
+      "Review set by set side by side, change any decision, then apply.",
+      "Analysis stays on your device.",
     ],
     media: {
       src: "media/auto-cull.webp",
@@ -126,7 +134,7 @@ export const features: Feature[] = [
     id: "tethering",
     guide: "tethering",
     title: "Tethered shooting (Experimental)",
-    lede: "Shoot from Immage with live view, camera settings and focus control; new photos appear as you take them. Save a shoot's folder, naming and crop guide as a session, or scan film with the negative steps applied to each frame.",
+    lede: "Shoot from Immage over USB or Wi-Fi with live view, camera settings and focus control; new photos appear as you take them. Use a self-timer, intervals or bracketing, and frame with grids or a library photo overlay. Save a shoot as a session, or scan film and have each frame arrive converted and cropped.",
     points: [],
   },
   {
@@ -140,7 +148,7 @@ export const features: Feature[] = [
     id: "looks",
     guide: "presets-and-looks",
     title: "Presets and 53 film looks",
-    lede: "Presets set sliders with an Amount; looks are film emulations from João Almeida's t3mujinpack, with their own strength. Both preview live on your photo.",
+    lede: "Editing presets save adjustments, darktable module presets and metadata, and apply to one photo or a whole selection in one undoable step. Looks are film emulations from João Almeida's t3mujinpack, with their own strength. Both preview live on your photo.",
     points: [],
     media: {
       src: "media/presets.webp",
@@ -200,6 +208,13 @@ export const features: Feature[] = [
     points: [],
   },
   {
+    id: "edit-in",
+    guide: "edit-in",
+    title: "Edit In other programs",
+    lede: "Send photos to PhotoCraft, Helicon Focus, Macro Studio, DxO PureRAW, or your own editor, RAW preprocessor or focus stacker. Results come back beside their originals.",
+    points: [],
+  },
+  {
     id: "accelerator",
     guide: "immage-accelerator",
     title: "Immage Accelerator",
@@ -210,14 +225,14 @@ export const features: Feature[] = [
     id: "interface",
     guide: "preferences",
     title: "Menus, themes and languages",
-    lede: "Menus with their shortcuts, built-in or custom themes, and English, German or Spanish.",
+    lede: "Menus with their shortcuts, built-in or custom themes, and English, French, German, Italian, Japanese, Portuguese or Spanish.",
     points: [],
   },
   {
     id: "export",
     guide: "export",
     title: "Export with frames and captions",
-    lede: "To a folder, beside the originals or to an Immich album, with sizes, file-name templates, frames, captions and a watermark.",
+    lede: "To a folder, beside the originals or to an Immich album, as JPEG, TIFF, PNG, WebP, JPEG XL or DNG, with sizes, file-name templates, frames, captions and a watermark.",
     points: [],
   },
   {
