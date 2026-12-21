@@ -67,21 +67,28 @@ export const features: Feature[] = [
     lede: "Remove dust spots, blemishes and distractions. Immage picks the source; you can move it.",
     points: [
       "Fill and Blur layers even out skin tones and color blotches, each with its own settings.",
+      "Generative removal replaces AI-selected objects or brushed spots and saves a new DNG or JPEG.",
       "Select several spots to change or delete them at once.",
     ],
     media: {
       src: "media/heal.webp",
-      alt: "The Heal panel with one spot on the grille of a red vintage Ford, a dashed circle marking its source, and the Show spots choice",
+      alt: "The Heal panel with a spot selected on the photo and controls for Heal, Clone, Fill, Blur and Generative removal",
       width: 1600,
-      height: 1046,
+      height: 784,
     },
   },
   {
     id: "crop",
     guide: "crop",
     title: "Crop & Geometry",
-    lede: "Crop, straighten, rotate and correct perspective in one tool, with the pixel size and angle shown as you work. A RAW shot at an in-camera aspect ratio opens with the crop of its JPEG.",
+    lede: "Crop, straighten, rotate, shear and correct perspective in one tool, with the pixel size and angle shown as you work. A RAW shot at an in-camera aspect ratio opens with the crop of its JPEG.",
     points: [],
+    media: {
+      src: "media/crop.webp",
+      alt: "The Crop & Geometry panel with the crop frame, straighten, rotate, shear and perspective controls",
+      width: 1600,
+      height: 784,
+    },
   },
   {
     id: "negative",
@@ -103,7 +110,7 @@ export const features: Feature[] = [
     title: "Find any photo",
     lede: "Search by what is in the photo, by file name, or filter by rating, picks, camera, lens, keywords, date and more.",
     points: [
-      "Smart search finds photos by what they show, in one folder or all of them.",
+      "Smart search finds photos by what they show, in one folder or across the Library Index.",
       "Collections keep saved filters and Immich albums a click away.",
     ],
     media: {
@@ -120,7 +127,7 @@ export const features: Feature[] = [
     lede: "Pick General, Portrait, Wildlife or Landscape, or a Quick cull. Auto Cull finds blurry photos and groups look-alikes into sets, suggesting which to keep. Nothing is moved or deleted.",
     points: [
       "Subject focus checks sharpness on faces or the main subject; Portrait also rejects closed eyes.",
-      "Review set by set side by side, change any decision, then apply.",
+      "Review set by set with 1 to 6 photos side by side, pin the Best frame, or go full screen.",
       "Analysis stays on your device.",
     ],
     media: {
@@ -128,6 +135,26 @@ export const features: Feature[] = [
       alt: "Auto Cull's results for a burst of a small yellow bird on a branch: the bar over the grid reads 1 set, 10 to reject, with Start review and Apply, one frame marked Best and the others marked Reject",
       width: 1600,
       height: 1046,
+    },
+  },
+  {
+    id: "library-index",
+    guide: "library-index",
+    title: "Library Index",
+    lede: "Add folders to the Library Index to browse their subfolders, counts and camera details even when a drive or NAS is disconnected. Find searches it across all folders.",
+    points: [],
+  },
+  {
+    id: "statistics",
+    guide: "statistics",
+    title: "Statistics",
+    lede: "See your cameras, lenses, settings, shooting hours, locations and keeper rates, and click any chart to filter your photos.",
+    points: [],
+    media: {
+      src: "media/statistics.webp",
+      alt: "The Statistics view showing camera, lens, exposure, time and top-image charts",
+      width: 1600,
+      height: 784,
     },
   },
   {
@@ -204,7 +231,7 @@ export const features: Feature[] = [
     id: "advanced",
     guide: "advanced-mode",
     title: "Module order, presets and color calibration",
-    lede: "Advanced mode adds darktable modules, presets, saved card layouts and module order, and profiles a ColorChecker or SpyderCheckr.",
+    lede: "Advanced mode adds darktable modules, on-photo pickers and curve handles, presets, saved card layouts and module order, and profiles a ColorChecker or SpyderCheckr.",
     points: [],
   },
   {
@@ -232,8 +259,14 @@ export const features: Feature[] = [
     id: "export",
     guide: "export",
     title: "Export with frames and captions",
-    lede: "To a folder, beside the originals or to an Immich album, as JPEG, TIFF, PNG, WebP, JPEG XL or DNG, with sizes, file-name templates, frames, captions and a watermark.",
+    lede: "To a folder, beside the originals or to an Immich album, as JPEG, TIFF, PNG, WebP, JPEG XL, AVIF, HEIF, OpenEXR or DNG, with sizes, file-name templates, frames, captions and a watermark.",
     points: [],
+    media: {
+      src: "media/export.webp",
+      alt: "The Export dialog showing format, sizing, naming and destination options",
+      width: 1600,
+      height: 784,
+    },
   },
   {
     id: "print",
