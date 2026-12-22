@@ -78,16 +78,23 @@ export const downloads: Download[] = [
   {
     os: "macos",
     name: "macOS",
-    requirements: "Apple silicon, macOS 15 or newer",
-    files: file("Download .dmg", /-macOS-arm64\.dmg$/),
+    requirements: "Apple silicon or Intel, macOS 15 or newer",
+    files: [
+      ...file("Apple silicon .dmg", /-macOS-arm64\.dmg$/),
+      ...file("Intel .dmg", /-macOS-x64\.dmg$/),
+    ],
     firstOpen:
       "Drag Immage to Applications and open it once. When macOS says it can't check it, go to System Settings › Privacy & Security and click Open Anyway.",
   },
   {
     os: "windows",
     name: "Windows",
-    requirements: "Windows 10 or 11, x64. Windows on ARM through x64 emulation",
-    files: file("Download installer", /-Windows-x64-setup\.exe$/),
+    requirements:
+      "Windows 10 or 11, x64. Windows 11 on ARM, natively (experimental) or with the x64 installer, through emulation",
+    files: [
+      ...file("x64 installer", /-Windows-x64-setup\.exe$/),
+      ...file("ARM64 installer (experimental)", /-Windows-arm64-setup\.exe$/),
+    ],
     firstOpen: "Run the installer. When SmartScreen stops it, click More info, then Run anyway.",
   },
   {
@@ -102,13 +109,16 @@ export const downloads: Download[] = [
   },
 ];
 
-/** One file per platform, for the hero's direct download button. */
+/** The files the hero's direct download button offers. Windows on ARM gets the
+ * x64 installer there, which runs on both; its own is experimental, so it is
+ * only in the cards. */
 const asset = (re: RegExp) => {
   const a = find(re);
   return a ? { url: a.url as string, size: a.size as number } : undefined;
 };
 export const direct = {
-  macos: asset(/-macOS-arm64\.dmg$/),
+  macosArm64: asset(/-macOS-arm64\.dmg$/),
+  macosX64: asset(/-macOS-x64\.dmg$/),
   windows: asset(/-Windows-x64-setup\.exe$/),
   linuxX64: asset(/-Linux-x86_64\.AppImage$/),
   linuxArm64: asset(/-Linux-arm64\.AppImage$/),
