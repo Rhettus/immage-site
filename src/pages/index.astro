@@ -82,8 +82,8 @@ const steps = [
     <article>
       <h2>darktable does the pixels</h2>
       <p>
-        Every edit is a darktable module. Immage adds no processing of its own, so darktable opens an Immage edit and
-        renders it the same.
+        Your edits are darktable modules, saved in darktable's own sidecar format. darktable 5.8 opens an Immage edit
+        and renders it the same, except for Immage's AI masks.
       </p>
       <a href={darktable}>darktable compatibility →</a>
     </article>
@@ -175,9 +175,8 @@ const steps = [
     <div>
       <h2>Using darktable already?</h2>
       <p>
-        Try Immage on copies first. It uses a development version of darktable, and stable releases may not read its
-        newer module or mask formats. Need every module and full pipeline control? Keep editing in a compatible
-        darktable.
+        Immage follows the latest stable release, currently darktable 5.8, and shares its modules. Try Immage on
+        copies first if you use AI masks, because darktable cannot read them directly.
       </p>
     </div>
     <a class="btn" href={darktable}>darktable compatibility</a>
