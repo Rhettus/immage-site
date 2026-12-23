@@ -7,6 +7,7 @@ export const REPO = "Rhettus/immage";
 // A newer release automatically uses its own tag unless listed here.
 export const RELEASE_GUIDE_REFS = {
   "v0.50.1": "docs/v0.50.1",
+  "v0.52.0": "docs/v0.52.0",
 };
 export const CACHE = ".cache/immage";
 // the site is served from the root of https://immage.photo
