@@ -29,10 +29,12 @@ export async function detectPlatform(): Promise<Platform> {
     if (os) break;
   }
 
-  // Only Linux has builds per architecture. Chromium reports it through
-  // client hints; Firefox puts it in the user agent.
+  // macOS and Linux downloads differ per architecture (Windows' x64 installer
+  // runs on both). Chromium reports it through client hints, and Linux
+  // browsers put it in the user agent. Safari and Firefox say "Intel" on every
+  // Mac, so there the architecture stays unknown.
   let arch: Arch | undefined;
-  if (os === "linux") {
+  if (os === "linux" || os === "macos") {
     try {
       const hints = await data?.getHighEntropyValues?.(["architecture"]);
       if (hints?.architecture) arch = hints.architecture === "arm" ? "arm64" : "x64";

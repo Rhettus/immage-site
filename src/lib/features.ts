@@ -50,6 +50,7 @@ export const features: Feature[] = [
     lede: "Brighten a face, darken the sky, warm the foreground. Each mask has its own sliders.",
     points: [
       "AI Subject, Sky, Background, People and Select Object, with soft edges for hair and fur.",
+      "Face masks for skin, eyes, lips, hair and more, on every face or the ones you pick.",
       "Brushes, gradients, and color, luminance and depth ranges.",
       "Hover a range control to preview the selection.",
     ],
@@ -67,14 +68,15 @@ export const features: Feature[] = [
     lede: "Remove dust spots, blemishes and distractions. Immage picks the source; you can move it.",
     points: [
       "Fill and Blur layers even out skin tones and color blotches, each with its own settings.",
-      "Generative removal replaces AI-selected objects or brushed spots and saves a new DNG or JPEG.",
+      "Generative removal: paint over a distraction or select it with AI, and AI fills the space.",
+      "Removals and AI Denoise share one DNG per Bayer RAW, and you can undo them later.",
       "Select several spots to change or delete them at once.",
     ],
     media: {
       src: "media/heal.webp",
-      alt: "The Heal panel with a spot selected on the photo and controls for Heal, Clone, Fill, Blur and Generative removal",
+      alt: "The Heal panel with the Generative remove brush on, and a painted area tinted on the grille of the red vintage Ford",
       width: 1600,
-      height: 784,
+      height: 1046,
     },
   },
   {
@@ -111,11 +113,12 @@ export const features: Feature[] = [
     lede: "Search by what is in the photo, by file name, or filter by rating, picks, camera, lens, keywords, date and more.",
     points: [
       "Smart search finds photos by what they show, in one folder or across the Library Index.",
+      "Range sliders for ISO, aperture, shutter speed, focal length and megapixels.",
       "Collections keep saved filters and Immich albums a click away.",
     ],
     media: {
       src: "media/find.webp",
-      alt: "Find in the column beside the grid, with the 3+ stars and RAW filters on, leaving four photos of the red vintage Ford",
+      alt: "Find in the column beside the grid, with two filters on and the ISO range slider open, leaving four photos of the red vintage Ford",
       width: 1600,
       height: 1046,
     },
@@ -128,11 +131,12 @@ export const features: Feature[] = [
     points: [
       "Subject focus checks sharpness on faces or the main subject; Portrait also rejects closed eyes.",
       "Review set by set with 1 to 6 photos side by side, pin the Best frame, or go full screen.",
+      "Merge or split off sets as you review, and resume an unfinished cull later.",
       "Analysis stays on your device.",
     ],
     media: {
       src: "media/auto-cull.webp",
-      alt: "Auto Cull's results for a burst of a small yellow bird on a branch: the bar over the grid reads 1 set, 10 to reject, with Start review and Apply, one frame marked Best and the others marked Reject",
+      alt: "Auto Cull's results for a burst of a small yellow bird on a branch: the bar over the grid reads 1 set, 10 to reject, with Start review and Apply, one frame marked Best, one Keep and the others Reject",
       width: 1600,
       height: 1046,
     },
@@ -217,7 +221,7 @@ export const features: Feature[] = [
     id: "denoise",
     guide: "adjustments#detail",
     title: "AI Denoise",
-    lede: "Denoise one RAW or a whole selection into new DNGs, with a before and after preview.",
+    lede: "Denoise one RAW or a whole selection, with a before and after preview. Open the DNG again to change the amount and keep your edits.",
     points: [],
   },
   {
@@ -231,7 +235,28 @@ export const features: Feature[] = [
     id: "advanced",
     guide: "advanced-mode",
     title: "Module order, presets and color calibration",
-    lede: "Advanced mode adds darktable modules, on-photo pickers and curve handles, presets, saved card layouts and module order, and profiles a ColorChecker or SpyderCheckr.",
+    lede: "Advanced mode adds darktable modules, Liquify, external raster masks, on-photo pickers and curve handles, presets, saved card layouts and module order, and profiles a ColorChecker or SpyderCheckr.",
+    points: [],
+  },
+  {
+    id: "assistant",
+    guide: "ai-assistant",
+    title: "Edit with an AI assistant",
+    lede: "Let an assistant that supports local MCP servers, such as Claude Code, Codex CLI or Gemini CLI, edit the photo you have open. Watch each change, undo it in History, or stop it from the toolbar. Off until you turn it on.",
+    points: [],
+  },
+  {
+    id: "snapshots",
+    guide: "history-and-sync#compare-snapshots-of-an-edit",
+    title: "Snapshots of an edit",
+    lede: "Keep a moment of an edit, compare it with where you are now, and restore it if it was better. Snapshots last until Immage closes.",
+    points: [],
+  },
+  {
+    id: "command-line",
+    guide: "command-line",
+    title: "Command line",
+    lede: "Export photos with your presets, and save or restore Immage backups, from a script.",
     points: [],
   },
   {
@@ -259,7 +284,7 @@ export const features: Feature[] = [
     id: "export",
     guide: "export",
     title: "Export with frames and captions",
-    lede: "To a folder, beside the originals or to an Immich album, as JPEG, TIFF, PNG, WebP, JPEG XL, AVIF, HEIF, OpenEXR or DNG, with sizes, file-name templates, frames, captions and a watermark.",
+    lede: "To a folder, beside the originals or to an Immich album, as JPEG, TIFF, PNG, WebP, JPEG XL, AVIF, HEIF, OpenEXR or DNG, with sizes, file-name templates, frames, captions and a watermark. HDR in PQ or HLG for AVIF, HEIF, JPEG XL and PNG.",
     points: [],
     media: {
       src: "media/export.webp",

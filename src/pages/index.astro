@@ -47,12 +47,14 @@ const steps = [
           class="btn primary"
           id="get"
           href={url("#download")}
-          data-macos={dl.macos?.url}
+          data-macos-arm64={dl.macosArm64?.url}
+          data-macos-x64={dl.macosX64?.url}
           data-windows={dl.windows?.url}
           data-linux-x64={dl.linuxX64?.url}
           data-linux-arm64={dl.linuxArm64?.url}
           data-sizes={JSON.stringify({
-            macos: dl.macos && mb(dl.macos.size),
+            "macos-arm64": dl.macosArm64 && mb(dl.macosArm64.size),
+            "macos-x64": dl.macosX64 && mb(dl.macosX64.size),
             windows: dl.windows && mb(dl.windows.size),
             "linux-x64": dl.linuxX64 && mb(dl.linuxX64.size),
             "linux-arm64": dl.linuxArm64 && mb(dl.linuxArm64.size),
@@ -60,7 +62,7 @@ const steps = [
         >
         <a class="btn" href={url("guide/getting-started/")}>Read the guide</a>
       </div>
-      <p class="platforms" id="get-note">macOS · Windows · Linux, x86-64 and ARM64</p>
+      <p class="platforms" id="get-note">macOS · Windows · Linux</p>
     </div>
     <div class="wrap shot">
       <div class="window frame">
@@ -203,7 +205,8 @@ const steps = [
 
   const NAMES = { macos: "macOS", windows: "Windows", linux: "Linux" } as const;
   const NOTES = {
-    macos: "Apple silicon, macOS 15 or newer",
+    "macos-arm64": "Apple silicon, macOS 15 or newer",
+    "macos-x64": "Intel, macOS 15 or newer",
     windows: "Windows 10 or 11 · installer",
     "linux-x64": "x86-64 AppImage",
     "linux-arm64": "ARM64 AppImage",
@@ -213,7 +216,7 @@ const steps = [
   const note = document.getElementById("get-note");
   if (button && note) {
     const { os, arch } = await detectPlatform();
-    const key = os === "linux" ? (arch ? `linux-${arch}` : undefined) : os;
+    const key = os === "windows" ? os : os && arch ? `${os}-${arch}` : undefined;
     const href = key && button.dataset[key.replace(/-(\w)/, (_, c) => c.toUpperCase())];
     if (os && href && key) {
       const sizes = JSON.parse(button.dataset.sizes || "{}");
@@ -226,7 +229,7 @@ const steps = [
         Object.assign(document.createElement("a"), { href: "#download", textContent: "Other platforms" }),
       );
     } else if (os) {
-      // e.g. Linux with an unknown architecture: let them pick a card.
+      // a Mac or Linux with an unknown architecture: let them pick a card.
       button.textContent = `Download for ${NAMES[os]}`;
     }
   }
