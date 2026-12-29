@@ -19,6 +19,8 @@ export const features: Feature[] = [
     lede: "Basic, Tone Curve, HSL / Color, B&W Mix, Color Grading, Detail, Lens Corrections, Transform and Effects, with their usual slider names.",
     points: [
       "No process version to pick: AgX tone mapping plays that part.",
+      "Look pad: set the overall look with one dot, from soft to sharp and dark to bright.",
+      "Main colors: drag in a square to make one of the photo's own colors lighter or richer.",
       "Adjust mode: pick a slider with a letter, then change it with the wheel or arrow keys.",
       "HSL's Custom tab adjusts any colors you pick from the photo.",
     ],
@@ -51,12 +53,12 @@ export const features: Feature[] = [
     points: [
       "AI Subject, Sky, Background, People and Select Object, with soft edges for hair and fur.",
       "Face masks for skin, eyes, lips, hair and more, on every face or the ones you pick.",
-      "Brushes, gradients, and color, luminance and depth ranges.",
+      "Brushes, color, luminance and depth ranges, and gradients that bend to follow a hill.",
       "Hover a range control to preview the selection.",
     ],
     media: {
       src: "media/masks.webp",
-      alt: "A linear gradient mask from the top of the photo, shown with its overlay, and the Masks panel with the mask's own Exposure at -0.70",
+      alt: "A linear gradient mask from the top of the photo, shown with its overlay, and the Masks panel with the mask's own Exposure at -0.68",
       width: 1600,
       height: 1046,
     },
@@ -68,28 +70,28 @@ export const features: Feature[] = [
     lede: "Remove dust spots, blemishes and distractions. Immage picks the source; you can move it.",
     points: [
       "Fill and Blur layers even out skin tones and color blotches, each with its own settings.",
-      "Generative removal: paint over a distraction or select it with AI, and AI fills the space.",
-      "Removals and AI Denoise share one DNG per Bayer RAW, and you can undo them later.",
+      "Generative removal: paint over a distraction or select it with AI, and AI fills the space to match the detail and grain around it.",
+      "Removals and AI Denoise share one DNG per Bayer or X-Trans RAW, and you can undo them later.",
       "Select several spots to change or delete them at once.",
     ],
     media: {
       src: "media/heal.webp",
-      alt: "The Heal panel with the Generative remove brush on, and a painted area tinted on the grille of the red vintage Ford",
+      alt: "The Heal panel with the Generative remove brush on, a painted area tinted on the grille of the red vintage Ford, and Remove selection ready",
       width: 1600,
-      height: 1046,
+      height: 1234,
     },
   },
   {
     id: "crop",
     guide: "crop",
     title: "Crop & Geometry",
-    lede: "Crop, straighten, rotate, shear and correct perspective in one tool, with the pixel size and angle shown as you work. A RAW shot at an in-camera aspect ratio opens with the crop of its JPEG.",
+    lede: "Crop, straighten, rotate, shear and correct perspective in one tool, with the pixel size and angle shown as you work. Drag outside the frame to rotate, and compose with guides such as the golden spiral. A RAW shot at an in-camera aspect ratio opens with the crop of its JPEG.",
     points: [],
     media: {
       src: "media/crop.webp",
       alt: "The Crop & Geometry panel with the crop frame, straighten, rotate, shear and perspective controls",
       width: 1600,
-      height: 784,
+      height: 1046,
     },
   },
   {
@@ -114,6 +116,7 @@ export const features: Feature[] = [
     points: [
       "Smart search finds photos by what they show, in one folder or across the Library Index.",
       "Range sliders for ISO, aperture, shutter speed, focal length and megapixels.",
+      "The grid's timeline jumps to any date in a folder.",
       "Collections keep saved filters and Immich albums a click away.",
     ],
     media: {
@@ -142,10 +145,31 @@ export const features: Feature[] = [
     },
   },
   {
+    id: "people",
+    guide: "people",
+    title: "People (Preview)",
+    lede: "Immage finds the faces in your photos and groups the ones that look alike. Name them, then find photos by who is in them. Off until you turn it on, and face data stays on your computer.",
+    points: [],
+  },
+  {
+    id: "import",
+    guide: "import",
+    title: "Pick your keepers before you import",
+    lede: "View the photos on a card at full size, pick, reject or rate them, and copy only the keepers. Each copy is verified.",
+    points: [],
+  },
+  {
+    id: "keywords",
+    guide: "library#use-keyword-suggestions",
+    title: "Keyword suggestions",
+    lede: "Immage suggests keywords from what is in the picture and from photos taken nearby. After an Auto Cull, add them set by set.",
+    points: [],
+  },
+  {
     id: "library-index",
     guide: "library-index",
     title: "Library Index",
-    lede: "Add folders to the Library Index to browse their subfolders, counts and camera details even when a drive or NAS is disconnected. Find searches it across all folders.",
+    lede: "Local folders are indexed automatically, and you can add network drives. Browse their subfolders, counts and camera details even when a drive or NAS is disconnected. Find searches it across all folders.",
     points: [],
   },
   {
@@ -179,7 +203,7 @@ export const features: Feature[] = [
     id: "looks",
     guide: "presets-and-looks",
     title: "Presets and 53 film looks",
-    lede: "Editing presets save adjustments, darktable module presets and metadata, and apply to one photo or a whole selection in one undoable step. Looks are film emulations from João Almeida's t3mujinpack, with their own strength. Both preview live on your photo.",
+    lede: "Editing presets save adjustments, darktable module presets and metadata, and apply with a click to one photo or a whole selection. Star your favorites to keep them at the top. Looks are film emulations from João Almeida's t3mujinpack, with their own strength. Both preview live on your photo.",
     points: [],
     media: {
       src: "media/presets.webp",
@@ -208,6 +232,7 @@ export const features: Feature[] = [
     lede: "Render a photo as a real film stock developed and printed on paper, from measured data, with darktable's spektrafilm.",
     points: [
       "Pick a film and paper from tiles that preview your photo.",
+      "Add more films, such as CineStill 800T, Ilford HP5 and Fujifilm Velvia 50.",
       "Set exposure, color, grain and halation, or save it all as a preset.",
     ],
     media: {
@@ -221,7 +246,7 @@ export const features: Feature[] = [
     id: "denoise",
     guide: "adjustments#detail",
     title: "AI Denoise",
-    lede: "Denoise one RAW or a whole selection, with a before and after preview. Open the DNG again to change the amount and keep your edits.",
+    lede: "Denoise one RAW or a whole selection. Set the amount and even out blotches of color in a before and after preview. Save a DNG that you can change later, or turn on denoising in place, which only Immage can show.",
     points: [],
   },
   {
@@ -290,7 +315,7 @@ export const features: Feature[] = [
       src: "media/export.webp",
       alt: "The Export dialog showing format, sizing, naming and destination options",
       width: 1600,
-      height: 784,
+      height: 1062,
     },
   },
   {
