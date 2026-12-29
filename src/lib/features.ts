@@ -246,7 +246,7 @@ export const features: Feature[] = [
     id: "denoise",
     guide: "adjustments#detail",
     title: "AI Denoise",
-    lede: "Denoise one RAW or a whole selection. Set the amount, detail and sharpening together in a before and after preview. Save a DNG that you can change later, or turn on denoising in place, which only Immage can show.",
+    lede: "Denoise one RAW or a whole selection. Set the amount and even out blotches of color in a before and after preview. Save a DNG that you can change later, or turn on denoising in place, which only Immage can show.",
     points: [],
   },
   {
