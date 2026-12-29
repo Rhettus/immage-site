@@ -16,7 +16,7 @@ const href = (guide: string) => {
 };
 
 const steps = [
-  { n: "01", title: "Import", text: "Copy off the card, verified byte for byte, with photos you already have marked.", guide: "import" },
+  { n: "01", title: "Import", text: "Pick the keepers on the card, then copy them, verified byte for byte, with photos you already have marked.", guide: "import" },
   { n: "02", title: "Cull", text: "Let Auto Cull flag the blurry shots and look-alikes, then rate, pick, label and keyword. All of it goes in the sidecar.", guide: "library#auto-cull" },
   { n: "03", title: "Edit", text: "Familiar panels and masks, rendered by darktable.", guide: "adjustments" },
   { n: "04", title: "Share", text: "Export to a folder or an Immich album, framed and captioned.", guide: "export" },
@@ -85,7 +85,7 @@ const steps = [
       <h2>darktable does the pixels</h2>
       <p>
         Your edits are darktable modules, saved in darktable's own sidecar format. darktable 5.8 opens an Immage edit
-        and renders it the same, except for Immage's AI masks.
+        and renders it the same, except for Immage's AI masks and the optional in-place AI edits.
       </p>
       <a href={darktable}>darktable compatibility →</a>
     </article>
@@ -178,7 +178,7 @@ const steps = [
       <h2>Using darktable already?</h2>
       <p>
         Immage follows the latest stable release, currently darktable 5.8, and shares its modules. Try Immage on
-        copies first if you use AI masks, because darktable cannot read them directly.
+        copies first if you use AI masks or turn on in-place AI edits, because darktable cannot read them.
       </p>
     </div>
     <a class="btn" href={darktable}>darktable compatibility</a>
