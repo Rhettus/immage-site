@@ -58,7 +58,7 @@ export const features: Feature[] = [
     ],
     media: {
       src: "media/masks.webp",
-      alt: "A linear gradient mask from the top of the photo, shown with its overlay, and the Masks panel with the mask's own Exposure at -0.70",
+      alt: "A linear gradient mask from the top of the photo, shown with its overlay, and the Masks panel with the mask's own Exposure at -0.68",
       width: 1600,
       height: 1046,
     },
@@ -76,9 +76,9 @@ export const features: Feature[] = [
     ],
     media: {
       src: "media/heal.webp",
-      alt: "The Heal panel with the Generative remove brush on, and a painted area tinted on the grille of the red vintage Ford",
+      alt: "The Heal panel with the Generative remove brush on, a painted area tinted on the grille of the red vintage Ford, and Remove selection ready",
       width: 1600,
-      height: 1046,
+      height: 1234,
     },
   },
   {
@@ -91,7 +91,7 @@ export const features: Feature[] = [
       src: "media/crop.webp",
       alt: "The Crop & Geometry panel with the crop frame, straighten, rotate, shear and perspective controls",
       width: 1600,
-      height: 784,
+      height: 1046,
     },
   },
   {
@@ -315,7 +315,7 @@ export const features: Feature[] = [
       src: "media/export.webp",
       alt: "The Export dialog showing format, sizing, naming and destination options",
       width: 1600,
-      height: 784,
+      height: 1062,
     },
   },
   {
