@@ -19,8 +19,8 @@ export const features: Feature[] = [
     lede: "Basic, Tone Curve, HSL / Color, B&W Mix, Color Grading, Detail, Lens Corrections, Transform and Effects, with their usual slider names.",
     points: [
       "No process version to pick: AgX tone mapping plays that part.",
+      "Match Camera: give a RAW photo the look of your camera's own JPEG, then keep editing with your sliders.",
       "Look pad: set the overall look with one dot, from soft to sharp and dark to bright.",
-      "Main colors: drag in a square to make one of the photo's own colors lighter or richer.",
       "Adjust mode: pick a slider with a letter, then change it with the wheel or arrow keys.",
       "HSL's Custom tab adjusts any colors you pick from the photo.",
     ],
@@ -35,9 +35,12 @@ export const features: Feature[] = [
   {
     id: "color-grading",
     guide: "adjustments#color-grading",
-    title: "Color grading on wheels",
-    lede: "Shadows, Midtones, Highlights and Global, each with a hue, saturation and luminance. Drag a wheel, or switch to sliders.",
-    points: [],
+    title: "Color grading and Mood",
+    lede: "Shape a photo's overall feel with one dot in Mood, or dial in Shadows, Midtones, Highlights and Global on wheels or sliders.",
+    points: [
+      "Mood: drag from muted to rich and airy to deep, adjust main colors, light the subject and apply color harmony while keeping skin tones natural.",
+      "Color wheels and sliders for Shadows, Midtones, Highlights and Global.",
+    ],
     media: {
       src: "media/color-grading.webp",
       alt: "The Color Grading wheels for Midtones, Shadows and Highlights, with the shadows pushed toward teal and the highlights toward orange",
@@ -54,6 +57,7 @@ export const features: Feature[] = [
       "AI Subject, Sky, Background, People and Select Object, with soft edges for hair and fur.",
       "Face masks for skin, eyes, lips, hair and more, on every face or the ones you pick.",
       "Brushes, color, luminance and depth ranges, and gradients that bend to follow a hill.",
+      "Copy drawn masks to match on each photo so a brushed sky, shadow or subject adapts to each target photo.",
       "Hover a range control to preview the selection.",
     ],
     media: {
@@ -70,7 +74,7 @@ export const features: Feature[] = [
     lede: "Remove dust spots, blemishes and distractions. Immage picks the source; you can move it.",
     points: [
       "Fill and Blur layers even out skin tones and color blotches, each with its own settings.",
-      "Generative removal: paint over a distraction or select it with AI, and AI fills the space to match the detail and grain around it.",
+      "Generative removal: paint over a distraction or select it with AI, and AI fills the space to match the detail and grain around it—or run it in place on JPEGs.",
       "Removals and AI Denoise share one DNG per Bayer or X-Trans RAW, and you can undo them later.",
       "Select several spots to change or delete them at once.",
     ],
@@ -134,7 +138,7 @@ export const features: Feature[] = [
     points: [
       "Subject focus checks sharpness on faces or the main subject; Portrait also rejects closed eyes.",
       "Review set by set with 1 to 6 photos side by side, pin the Best frame, or go full screen.",
-      "Merge or split off sets as you review, and resume an unfinished cull later.",
+      "Merge or split off sets as you review, give each set its own keyword and color label on Apply, and resume an unfinished cull later.",
       "Analysis stays on your device.",
     ],
     media: {
@@ -149,6 +153,20 @@ export const features: Feature[] = [
     guide: "people",
     title: "People (Preview)",
     lede: "Immage finds the faces in your photos and groups the ones that look alike. Name them, then find photos by who is in them. Off until you turn it on, and face data stays on your computer.",
+    points: [],
+  },
+  {
+    id: "map",
+    guide: "map",
+    title: "Map, geotagging and trip videos",
+    lede: "Explore photos on a globe or flat map, hover a place for its best shots, filter by area or date, and export your route as a trip video in up to 4K. Add locations to many photos at once in the Geotag tab by clicking, dragging or entering coordinates.",
+    points: [],
+  },
+  {
+    id: "books",
+    guide: "books",
+    title: "Photo books",
+    lede: "Make a photo book from selected photos, let Immage pick the best frames and lay out spreads, and export print-ready files for Blurb, Lulu, Prodigi, Canon SELPHY, Dirty Little Zine or a custom printer. Chat with a local AI model right inside Books.",
     points: [],
   },
   {
@@ -246,7 +264,7 @@ export const features: Feature[] = [
     id: "denoise",
     guide: "adjustments#detail",
     title: "AI Denoise",
-    lede: "Denoise one RAW or a whole selection. Set the amount and even out blotches of color in a before and after preview. Save a DNG that you can change later, or turn on denoising in place, which only Immage can show.",
+    lede: "Denoise one RAW or a whole selection. Compare before and after side by side, set the amount and even out blotches of color. Save a DNG that you can change later, or turn on denoising in place, which only Immage can show.",
     points: [],
   },
   {
@@ -267,7 +285,7 @@ export const features: Feature[] = [
     id: "assistant",
     guide: "ai-assistant",
     title: "Edit with an AI assistant",
-    lede: "Let an assistant that supports local MCP servers, such as Claude Code, Codex CLI or Gemini CLI, edit the photo you have open. Watch each change, undo it in History, or stop it from the toolbar. Off until you turn it on.",
+    lede: "Connect desktop AI apps such as Claude, ChatGPT Codex, Gemini CLI or LM Studio with one click, and let them edit the photo you have open or help build a book. Watch each change, undo it in History, or stop it from the toolbar. Off until you turn it on.",
     points: [],
   },
   {
@@ -295,14 +313,14 @@ export const features: Feature[] = [
     id: "accelerator",
     guide: "immage-accelerator",
     title: "Immage Accelerator",
-    lede: "Browse network shares from a shared index and cached previews, with thumbnails synced for offline use. Set it up on the NAS with one command.",
+    lede: "Browse network shares from a shared index, cached previews and shared edited thumbnails across all your computers, synced for offline use. Set it up on the NAS with one command.",
     points: [],
   },
   {
     id: "interface",
     guide: "preferences",
     title: "Menus, themes and languages",
-    lede: "Menus with their shortcuts, built-in or custom themes, and English, French, German, Italian, Japanese, Portuguese or Spanish.",
+    lede: "Menus with their shortcuts, a customizable tool rail, built-in or custom themes, and English, French, German, Italian, Japanese, Portuguese or Spanish.",
     points: [],
   },
   {
