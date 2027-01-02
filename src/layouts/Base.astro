@@ -123,7 +123,7 @@ const current = (p: string) => (path.startsWith(url(p)) ? "page" : undefined);
         </nav>
       </div>
       <p class="wrap built">
-        Guide built from immage <a href={`${GITHUB}/tree/${meta.sha}`}>{meta.ref}</a> · latest release
+        Guide built from immage <a href={`${GITHUB}/tree/${meta.sha}`}>{meta.ref}</a> · latest release{" "}
         {meta.release.tag}
       </p>
     </footer>
